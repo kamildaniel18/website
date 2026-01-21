@@ -98,7 +98,7 @@ export default function Example() {
             ))}
           </div> */}
         <p className="mt-8 text-center text-base text-gray-400">
-          &copy; 2025 Kamil Daniel, LLC. All rights reserved.
+          &copy; {new Date().getFullYear()} Kamil Daniel, LLC. All rights reserved.
         </p>
         <p className="mt-8 text-center text-base text-gray-400">
           By continuing to use the website, you agree to KamilDaniel&apos;s
