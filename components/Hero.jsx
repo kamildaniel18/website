@@ -160,10 +160,10 @@ export default function Example() {
             
           </figure>
                 <h1 className="text-4xl font-regular font-serif italic tracking-tight sm:text-center sm:text-6xl">
-                  Find your legal and compliance solution
+                  Legal, Operations & Management
                 </h1>
                 <p className="mt-6 text-lg leading-8 text-gray-600 sm:text-center">
-                A consultancy firm focused on legal, compliance, business, policy and ESG advice.
+                C-Suites focused on Cross Border Transactions Regulatory, Governance, Fintech, AI & ESG.
                 </p>
                 <div className="mt-8 flex gap-x-4 sm:justify-center">
                   <a

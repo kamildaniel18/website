@@ -13,14 +13,14 @@
   ```
 */
 
-import kamil from "../public/img/kamil_profile.jpg";
+import kamil from "../public/img/kamil_headshot.jpeg";
 import Image from "next/image";
 const people = [
   {
     name: "Kamil Daniel Akdag",
     role: "Founding Partner",
     imageUrl: kamil,
-    bio: "Current PhD in Law Candidate at Trinity College researching Environmental International and Technology Law with a focus on the Regulatory Challenges of applying Blockchain to Carbon Markets. Ambassador for Blockchain supporting MRV functions (reporting & compliance) at the Crypto Valley Association",
+    bio: "Trusted legal and operations advisors for fintech, AI, blockchain, digital assets, and ESG ventures, guiding cross-border transactions and regulatory compliance with clarity and precision. Bringing executive-level Chief of Staff support to legal, compliance, PR, and operational functions to drive informed decisions and sustainable growth. Lived in 12 countries and versatile in 5 languages, ready for any challenge.",
     twitterUrl: "#",
     linkedinUrl:
       "https://ch.linkedin.com/in/kamilkdaniel?trk=public-profile-badge-profile-badge-view-profile-cta",
@@ -35,27 +35,10 @@ export default function Example() {
         <div className="space-y-12 lg:grid lg:grid-cols-3 lg:gap-8 lg:space-y-0">
           <div className="space-y-5 sm:space-y-4">
             <h2 className="text-3xl font-regular font-serif italic tracking-tight sm:text-4xl">
-              About Me
+              About Us
             </h2>
             <p className="text-md font-regular text-gray-500 text-justify tracking-tight">
-              A boutique legal and consulting firm in the heart of London.
-              Kamil&apos;s combined experience varies from work within
-              regulator-public institutions, Global think tanks, European
-              Political parties, and Private Corporate practices. Ranging from
-              pre-seeds, startups, scale-ups, and finally, private companies or
-              publicly listed (FTSE, NYSE, S&P500), examining both from a
-              corporate angle and a regulator’s lens. Kamil uses his network of
-              corporate, public, and private clients to offer consultancy advice
-              diligently/duly within and across borders or jurisdictions​.
-              Whether international, regional, federal, or local. With his
-              analytical thinking skills and a keen eye for detail, Kamil offers
-              focused and diplomatic counsel while demonstrating balanced
-              judgment and taking responsibility for his actions. His diverse
-              international upbringing has ingrained in him the importance of
-              adaptability and resilience as an ongoing process throughout life.
-              His background entails residing in various countries, including
-              France, Poland, Belgium, Cyprus, Croatia, Sweden, the UK, Canada,
-              the United States, and Switzerland.
+              We are a boutique legal operations and advisory firm based in London, supporting founders, executive teams, and boards in highly regulated cross-border environments. Our expertise spans fintech, AI, blockchain, digital assets, and ESG-focused businesses, delivering integrated legal, compliance, governance, and operational solutions. Leveraging a strong litigation and regulatory background, we combine private sector execution with a regulator&apos;s perspective. This dual lens allows clients to anticipate risks, manage complexity, and confidently navigate multi-jurisdictional matters across the UK, EU, and North America. We advise on cross-border transactions, complex closings, strategic contracts, and end-to-end compliance and corporate governance frameworks. Acting as a central coordination hub, we collaborate seamlessly with external counsel, banks, regulators, auditors, and PR teams to ensure efficient delivery and alignment. Our approach is practical, commercial, and execution-focused. We translate legal and regulatory complexity into clear, actionable guidance, empowering informed decision-making and sustainable growth. Beyond traditional legal advice, we operate as a trusted Chief of Staff partner supporting legal, compliance, advisory, PR, and operational functions at the executive level. Pre-seed and growth-stage ventures. Scale-ups and technology-driven businesses. Financial services and regulated firms. Private and publicly listed companies
             </p>
           </div>
           <div className="lg:col-span-2">
@@ -70,6 +53,7 @@ export default function Example() {
                       <Image
                         layout="fill"
                         objectFit="cover"
+                        objectPosition="center 10%"
                         className="rounded-lg"
                         src={person.imageUrl}
                         alt=""
